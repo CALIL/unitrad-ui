@@ -465,7 +465,7 @@ export default class Results extends React.Component<Props, State> {
                         </div>
                       )
                     } else {
-                      return <div className="sidelogo"><span className="poweredby"/></div>
+                      return <div className="sidelogo"><span className="poweredby" role="img" aria-label="このサービスの検索技術はカーリルが提供しています"/></div>
                     }
                   }
                 })()}
