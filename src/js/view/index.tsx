@@ -475,7 +475,7 @@ export default class Index extends React.Component<Props, State> {
                           <span className="poweredby"/>
                         </a>)
                     } else {
-                      return <span className="poweredby" aria-label="このサービスの検索技術はカーリルが提供しています"/>
+                      return <span className="poweredby" role="img" aria-label="このサービスの検索技術はカーリルが提供しています"/>
                     }
                   })()}
                 </div>

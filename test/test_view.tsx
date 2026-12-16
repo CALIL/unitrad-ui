@@ -157,6 +157,11 @@ describe('Index（検索ボックス）', () => {
     assert.doesNotMatch(out, /poweredby/);
   });
 
+  it('ロゴにリンクしないときは、ロゴを画像として読み上げる', () => {
+    const out = html(<Index {...base} mode="simple" showLogo={true} linkLogo={false}/>);
+    assert.match(out, /<span class="poweredby" role="img" aria-label="このサービスの検索技術はカーリルが提供しています"/);
+  });
+
   it('URLのクエリから検索語を復元する', () => {
     setSearch('?q=' + encodeURIComponent('ねこ'));
     const out = html(<Index {...base} mode="simple"/>);
